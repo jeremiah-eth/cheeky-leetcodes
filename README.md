@@ -2,6 +2,8 @@
 
 A comprehensive collection of LeetCode problem solutions implemented in **C++** and **Python**. This repository contains 150+ carefully crafted solutions with clean, efficient code and optimal time/space complexity.
 
+> **Note**: The problems in this repository are organized in a randomized order to provide a fresh learning experience and prevent pattern memorization. Each problem maintains its original LeetCode number in the directory name for easy reference.
+
 ## 🚀 Repository Overview
 
 This repository provides high-quality solutions to LeetCode problems, organized by problem number and featuring:
@@ -14,11 +16,11 @@ This repository provides high-quality solutions to LeetCode problems, organized 
 
 ```
 LeetCode/
-├── 000. Two Sum/
+├── 001-Binary-Tree-Zigzag-Level-Order-Traversal/
 │   ├── solution.h          # C++ solution
 │   ├── solution.py         # Python solution
 │   └── TEST.cc            # Test cases (if available)
-├── 001. Add Two Numbers/
+├── 002-Find-All-Duplicates-in-an-Array/
 │   ├── solution.h
 │   ├── solution.py
 │   └── main.cpp           # Additional implementation
@@ -68,20 +70,20 @@ Each problem directory contains:
 - Advanced data structure problems
 - Mathematical algorithms
 
-## 📋 Complete Problem List
+## 📋 Complete Problem List (Randomized Order)
 
 | # | Problem | Difficulty | C++ | Python | Tags |
 |---|---------|------------|-----|--------|------|
-| 000 | [Two Sum](000.%20Two%20Sum/) | Easy | ✅ | ✅ | Hash Table, Array |
-| 001 | [Add Two Numbers](001.%20Add%20Two%20Numbers/) | Medium | ✅ | ✅ | Linked List, Math |
-| 002 | [Longest Substring Without Repeating Characters](002.%20Longest%20Substring%20Without%20Repeating%20Characters/) | Medium | ✅ | ✅ | Hash Table, String |
-| 004 | [Longest Palindromic Substring](004.%20Longest%20Palindromic%20Substring/) | Medium | ✅ | ✅ | String, DP |
-| 005 | [ZigZag Conversion](005.%20ZigZag%20Conversion/) | Medium | ✅ | ✅ | String |
-| 006 | [Reverse Integer](006.%20Reverse%20Integer/) | Easy | ✅ | ✅ | Math |
-| 007 | [Linked List Cycle](007.%20Linked%20List%20Cycle/) | Easy | ✅ | ✅ | Linked List, Two Pointers |
-| 008 | [Palindrome Number](008.%20Palindrome%20Number/) | Easy | ✅ | ✅ | Math |
-| 009 | [Regular Expression Matching](009.%20Regular%20Expression%20Matching/) | Hard | ✅ | ✅ | String, DP, Backtracking |
-| 010 | [Container With Most Water](010.%20Container%20With%20Most%20Water/) | Medium | ✅ | ✅ | Array, Two Pointers |
+| 001 | [Binary Tree Zigzag Level Order Traversal](001-Binary-Tree-Zigzag-Level-Order-Traversal/) | Medium | ✅ | ✅ | Tree, BFS |
+| 002 | [Find All Duplicates in an Array](002-Find-All-Duplicates-in-an-Array/) | Medium | ✅ | ✅ | Array |
+| 003 | [Plus One](003-Plus-One/) | Easy | ✅ | ✅ | Array, Math |
+| 004 | [Jump Game II](004-Jump-Game-II/) | Hard | ✅ | ✅ | Array, Greedy |
+| 005 | [Unique Paths II](005-Unique-Paths-II/) | Medium | ✅ | ✅ | Array, DP |
+| 006 | [3Sum Closest](006-3Sum-Closest/) | Medium | ✅ | ✅ | Array, Two Pointers |
+| 007 | [Scramble String](007-Scramble-String/) | Hard | ✅ | ✅ | String, DP |
+| 008 | [Sum Root to Leaf Numbers](008-Sum-Root-to-Leaf-Numbers/) | Medium | ✅ | ✅ | Tree, DFS |
+| 009 | [Binary Tree Level Order Traversal](009-Binary-Tree-Level-Order-Traversal/) | Medium | ✅ | ✅ | Tree, BFS |
+| 010 | [Subsets II](010-Subsets-II/) | Medium | ✅ | ✅ | Array, Backtracking |
 | 011 | [Integer to Roman](011.%20Integer%20to%20Roman/) | Medium | ✅ | ✅ | Math, String |
 | 012 | [Roman to Integer](012.%20Roman%20to%20Integer/) | Easy | ✅ | ✅ | Math, String |
 | 013 | [Longest Common Prefix](013.%20Longest%20Common%20Prefix/) | Easy | ✅ | ✅ | String |
